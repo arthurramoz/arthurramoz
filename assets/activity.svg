@@ -2,7 +2,7 @@
 <style>text{font-family:-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif;fill:#f0f0f2}.bar{transform-box:fill-box;transform-origin:left;animation:reveal 1.4s ease-out both}@keyframes reveal{from{transform:scaleX(0)}}@media(prefers-reduced-motion:reduce){.bar{animation:none}}</style>
 <rect width="780" height="236" rx="20" fill="#1a1a1f"/>
 <text x="26" y="35" font-size="19" font-weight="600">18 public repositories</text>
-<text x="754" y="35" text-anchor="end" font-size="15">2026-11-16 UTC</text>
+<text x="754" y="35" text-anchor="end" font-size="15">2026-11-30 UTC</text>
 <path d="M26 52H754" stroke="#42424c"/>
 <text x="26" y="83" font-size="17">Primary language · top four</text>
 <text x="26" y="113" font-size="15">JavaScript</text>
