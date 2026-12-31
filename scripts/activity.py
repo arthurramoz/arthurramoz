@@ -23,7 +23,7 @@ today = datetime.now(timezone.utc).date()
 svg = ['<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 236"><title>Public original repositories by language and creation year</title>',
        '<style>text{font-family:-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif;fill:#f0f0f2}.bar{transform-box:fill-box;transform-origin:left;animation:reveal 1.4s ease-out both}@keyframes reveal{from{transform:scaleX(0)}}@media(prefers-reduced-motion:reduce){.bar{animation:none}}</style>',
        '<rect width="780" height="236" rx="20" fill="#1a1a1f"/>',
-       f'<text x="26" y="35" font-size="19" font-weight="600">{len(repos)} public repositories</text>',
+       f'<text x="26" y="35" font-size="19" font-weight="600">Public repositories</text>',
        f'<text x="754" y="35" text-anchor="end" font-size="15">{today} UTC</text>',
        '<path d="M26 52H754" stroke="#42424c"/>']
 panels = [(26, "Primary language · top four", languages.most_common(4), "#48cae4"),
