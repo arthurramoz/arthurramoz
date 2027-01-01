@@ -36,18 +36,18 @@ Based in Mogi das Cruzes, Brazil. English B2.
       <a href="https://behind-the-visor.vercel.app"><b>Try it</b></a> or <a href="https://github.com/arthurramoz/Behind-The-Visor"><b>see the code</b></a>
     </td>
     <td width="50%" valign="top">
-      <a href="https://certezaquetem.com.br/home"><img src="assets/readme/covers/certeza-que-tem.webp" width="100%" alt="Certeza que Tem" /></a>
+      <a href="https://www.arthur-moreira-ramos.com.br/projetos?project=Certeza%20que%20Tem"><img src="assets/readme/covers/certeza-que-tem.webp" width="100%" alt="Certeza que Tem" /></a>
       <h3>Certeza que Tem</h3>
       Marketplace in production, with Pagar.me payments and J&amp;T Express freight.<br /><br />
-      <a href="https://certezaquetem.com.br/home"><b>Visit the store</b></a>
+      <a href="https://www.arthur-moreira-ramos.com.br/projetos?project=Certeza%20que%20Tem"><b>See the project</b></a>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://queimandobacon.com.br/"><img src="assets/readme/covers/queimando-o-bacon.webp" width="100%" alt="Queimando o Bacon" /></a>
+      <a href="https://www.arthur-moreira-ramos.com.br/projetos?project=Queimando%20o%20Bacon"><img src="assets/readme/covers/queimando-o-bacon.webp" width="100%" alt="Queimando o Bacon" /></a>
       <h3>Queimando o Bacon</h3>
       Delivery platform with 2 mobile apps and 3 web portals.<br /><br />
-      <a href="https://queimandobacon.com.br/"><b>Visit the site</b></a>
+      <a href="https://www.arthur-moreira-ramos.com.br/projetos?project=Queimando%20o%20Bacon"><b>See the project</b></a>
     </td>
     <td width="50%" valign="top">
       <a href="https://www.playelementa.com/"><img src="assets/readme/covers/elementa.webp" width="100%" alt="Elementa" /></a>
