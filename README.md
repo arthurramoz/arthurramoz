@@ -65,10 +65,10 @@ Based in Mogi das Cruzes, Brazil. English B2.
       <a href="https://www.arthur-moreira-ramos.com.br"><b>Open it</b></a> or <a href="https://github.com/arthurramoz/Portfolio"><b>see the code</b></a>
     </td>
     <td width="50%" valign="top">
-      <a href="https://adv-solange-pied.vercel.app/"><img src="assets/readme/covers/celina-linhares.webp" width="100%" alt="Celina Linhares" /></a>
+      <a href="https://celina-linhares-advocacia.vercel.app/"><img src="assets/readme/covers/celina-linhares.webp" width="100%" alt="Celina Linhares" /></a>
       <h3>Celina Linhares</h3>
       Website for a fictional law firm where a tangled thread straightens as you scroll.<br /><br />
-      <a href="https://adv-solange-pied.vercel.app/"><b>Visit the site</b></a> or <a href="https://github.com/arthurramoz/LandingPage-Adv"><b>see the code</b></a>
+      <a href="https://celina-linhares-advocacia.vercel.app/"><b>Visit the site</b></a> or <a href="https://github.com/arthurramoz/LandingPage-Adv"><b>see the code</b></a>
     </td>
   </tr>
 </table>
