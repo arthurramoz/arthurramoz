@@ -9,9 +9,10 @@
   </picture>
 </a>
 
-# Software engineer for web and mobile
+# Front-end engineer who also ships the back end
 
-I build marketplaces, delivery platforms and SaaS products, with mobile apps and online payments.<br />
+I turn Figma designs into fast, accessible interfaces with React, Next.js and TypeScript.<br />
+When the project needs it, I also build the API, the database and the payments with Node.js and PostgreSQL.<br />
 Based in Mogi das Cruzes, Brazil. English B2.
 
 <a href="https://www.arthur-moreira-ramos.com.br"><img src="assets/readme/portfolio.png" height="46" alt="See my portfolio" /></a>&nbsp;<a href="https://www.arthur-moreira-ramos.com.br/resume/Arthur%20Moreira%20Ramos%20English.pdf"><img src="assets/readme/cv.png" height="46" alt="Download my CV" /></a>&nbsp;<a href="https://www.linkedin.com/in/arthur-moreira-ramos/"><img src="assets/readme/linkedin.png" height="46" alt="LinkedIn" /></a>&nbsp;<a href="mailto:arthurmoreiraramosdev@gmail.com"><img src="assets/readme/email.png" height="46" alt="Email me" /></a>
@@ -20,10 +21,10 @@ Based in Mogi das Cruzes, Brazil. English B2.
 
 ## About me
 
-- **Now:** Full Stack Developer at CodoTech, building web and mobile apps in direct contact with clients.
+- **Now:** Full Stack Developer at CodoTech, focused on the front end of web and mobile apps, in direct contact with clients.
 - **Before:** Mestres da Web, where I grew from Front-End intern to Full Stack Developer.
 - **Studying:** Systems Analysis and Development at FATEC Mogi das Cruzes.
-- **Started in design,** and now I turn Figma screens into fast, accessible interfaces.
+- **Started in design,** so I care about how an interface looks as much as how it works.
 
 ## Projects
 
