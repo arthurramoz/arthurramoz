@@ -65,9 +65,9 @@ Based in Mogi das Cruzes, Brazil. English B2.
       <a href="https://www.arthur-moreira-ramos.com.br"><b>Open it</b></a> or <a href="https://github.com/arthurramoz/Portfolio"><b>see the code</b></a>
     </td>
     <td width="50%" valign="top">
-      <a href="https://adv-solange-pied.vercel.app/"><img src="assets/readme/covers/dra-solange.webp" width="100%" alt="Dra. Solange" /></a>
-      <h3>Dra. Solange</h3>
-      Law firm landing page that takes visitors to WhatsApp.<br /><br />
+      <a href="https://adv-solange-pied.vercel.app/"><img src="assets/readme/covers/celina-linhares.webp" width="100%" alt="Celina Linhares" /></a>
+      <h3>Celina Linhares</h3>
+      Website for a fictional law firm where a tangled thread straightens as you scroll.<br /><br />
       <a href="https://adv-solange-pied.vercel.app/"><b>Visit the site</b></a> or <a href="https://github.com/arthurramoz/LandingPage-Adv"><b>see the code</b></a>
     </td>
   </tr>
